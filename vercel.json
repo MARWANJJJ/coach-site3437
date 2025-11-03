@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm install",
+  "outputDirectory": "public",
+  "framework": "express",
+  "functions": {
+    "backend.js": {
+      "runtime": "now-node@4.5.0"
+    }
+  }
+}
